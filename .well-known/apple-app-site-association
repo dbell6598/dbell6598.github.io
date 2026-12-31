@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["9RN7S9U2F7.com.davidbellpersonalteam.Portion"],
+        "components": [ { "/": "/plaid/*" } ]
+      }
+    ]
+  }
+}
